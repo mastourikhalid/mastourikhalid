@@ -16,4 +16,3 @@ PHP · MySQL · JavaScript · HTML5 · CSS3 · Bootstrap · Laravel · React · 
 ## 📫 Connect with me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/khalid-mastouri)
-- 📸 [Instagram](https://www.instagram.com/khalid___mtr)
