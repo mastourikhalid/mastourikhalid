@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Khalid Mastouri 👋
 
-<!--
-**khalidmastouri2003-prog/khalidmastouri2003-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Digital Development student at CMC Béni Mellal, Morocco
+💻 Full-Stack Web Developer — PHP, MySQL, JavaScript, Bootstrap, Laravel, React
+🌱 Building **Fella7ti Digital**, a web platform for Moroccan farmers
+📍 From Safi, Morocco
 
-Here are some ideas to get you started:
+## 🚀 Featured Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Fella7ti Digital](https://fellahti.free.je)** — Agricultural management platform for Moroccan farmers (Arabic / RTL): farm & crop management, irrigation, expenses, weather alerts, dashboard and AI assistant. Built with PHP, MySQL and Bootstrap.
+
+## 🛠️ Tech Stack
+
+PHP · MySQL · JavaScript · HTML5 · CSS3 · Bootstrap · Laravel · React · Python
+
+## 📫 Connect with me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/khalid-mastouri)
+- 📸 [Instagram](https://www.instagram.com/khalid___mtr)
