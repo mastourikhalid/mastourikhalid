@@ -1,18 +1,50 @@
-# Hi, I'm Khalid Mastouri 👋
+<!--
+  Khalid Mastouri — GitHub profile README
+  Everything is built from contribution squares (animated SVG, no hosting needed).
+  Dark/light variants switch automatically with the visitor's GitHub theme.
+-->
 
-🎓 Digital Development student at CMC Béni Mellal, Morocco
-💻 Full-Stack Web Developer — PHP, MySQL, JavaScript, Bootstrap, Laravel, React
-🌱 Building **Fella7ti Digital**, a web platform for Moroccan farmers
-📍 From Safi, Morocco
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+    <img alt="Khalid Mastouri — Full-Stack Web Developer, Safi, Morocco" src="assets/hero-dark.svg" width="100%">
+  </picture>
+</p>
 
-## 🚀 Featured Project
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg">
+    <img alt="About Khalid" src="assets/about-dark.svg" width="100%">
+  </picture>
+</p>
 
-**[Fella7ti Digital](https://fellahti.free.je)** — Agricultural management platform for Moroccan farmers (Arabic / RTL): farm & crop management, irrigation, expenses, weather alerts, dashboard and AI assistant. Built with PHP, MySQL and Bootstrap.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+    <img alt="Tech stack: PHP, Laravel, JavaScript, React, MySQL, Bootstrap, HTML5, CSS3, Python" src="assets/stack-dark.svg" width="100%">
+  </picture>
+</p>
 
-## 🛠️ Tech Stack
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg">
+    <img alt="Projects: Fella7ti Digital and luxury-ecommerce" src="assets/projects-dark.svg" width="100%">
+  </picture>
+</p>
 
-PHP · MySQL · JavaScript · HTML5 · CSS3 · Bootstrap · Laravel · React · Python
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/facts-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/facts-light.svg">
+    <img alt="Facts about Khalid" src="assets/facts-dark.svg" width="100%">
+  </picture>
+</p>
 
-## 📫 Connect with me
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/khalid-mastouri)
+<p align="center">
+  <a href="https://fellahti.free.je">🌱 Fella7ti Digital</a> ·
+  <a href="https://www.linkedin.com/in/khalid-mastouri">💼 LinkedIn</a>
+</p>
